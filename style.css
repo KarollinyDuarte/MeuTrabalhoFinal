@@ -1,0 +1,191 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.pagina-inicial{
+    background-image: url(img/ouropreto.png);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.texto{
+    color: aliceblue;
+    text-shadow: 2px 2px 5px black;
+    background-color: rgba(13, 40, 70, 0.275);
+    padding: 40px;
+    max-width: 700px;
+    line-height: 1.6;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.texto h1{
+    font-size: 2.5rem;
+}
+
+.texto p{
+    font-size: 1.2rem;
+    line-height: 1.5;
+}
+
+nav{
+    display: flex;
+    padding: 20px;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgba(0,0,0,0.5);
+    color: #fff;
+}
+
+
+.menu{
+    display: flex;
+    list-style: none;
+    gap: 10px;
+    flex-wrap: wrap;
+    
+}
+
+.menu a{
+    color: #fff;
+    text-decoration: none;
+    display: inline-block;
+    padding: 10px;
+    margin: 5px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 8px 8px;
+    font-weight: bold;
+    font-size: 0.5cm;
+}
+
+.menu li a:hover{
+    background-color: rgba(255, 255, 255, 0.25);
+}
+
+main{
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+footer{
+    background-color: rgba(0,0,0,0.5);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+/* Pontos Turísticos */
+
+body{
+    background-color: #e5e5f2;
+}
+
+.cards{
+    display: grid;
+    padding: 10px;
+    margin: 10px;
+}
+
+.ponto{
+    display: flex;
+    align-items: center;
+    margin: 30px;
+    gap: 20px;
+    background-color: rgba(255, 255, 255, 0.233);
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.ponto h2{
+    margin-bottom: 15px;
+}
+
+.ponto p{
+    text-align: justify;
+}
+
+.ponto img{
+    width: 300px;
+    border-radius: 10px;
+}
+
+.inverso{
+    flex-direction: row-reverse;
+}
+
+.ponto:hover{
+    transform: scale(1.01);
+}
+
+/* Gastronomia */
+
+.intro{
+    max-width: 900px;
+    margin: 30px auto 10px auto;
+    text-align: center;
+    line-height: 1.6;
+    padding: 0 20px;
+    font-size: 1.2rem;
+}
+
+/* Cultura e Eventos */
+
+.titulo{
+    text-align: center;
+    font-size: 30px;
+}
+
+/* Curiosidades */
+
+.ponto img.img-numero{
+    width: 100px;      
+    height: auto;       
+    margin: 5px; 
+}    
+
+/* Página de Contato */
+
+.box-inputs{
+    display: flex;
+    flex-direction: column;
+}
+
+form{
+    background-color: #ffffff;
+    width: 350px;
+    padding: 17px;
+    border-radius: 20px;
+    box-shadow: 0.4px 0.5px 20px rgba(0, 0, 0, 0.275);
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 60px;
+}
+
+form input{
+    border-radius: 8px;
+    height: 30px;
+    padding-left: 8px;
+    
+}
+
+select{
+    border-radius: 8px;
+    height: 30px;
+    padding-left: 8px;
+}
+
+textarea{
+    border-radius: 8px;
+    padding-left: 8px;
+}

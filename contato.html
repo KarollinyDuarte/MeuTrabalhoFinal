@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fale Conosco</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="img/janela-de-conversa.png">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>Fale Conosco</h1>
+                <ul class="menu">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="pontos.html">Pontos Turísticos</a></li>
+                    <li><a href="gastronomia.html">Gastronomia</a></li>
+                    <li><a href="cultura.html">Cultura</a></li>
+                    <li><a href="curiosidades.html">Curiosidades</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+        <p class="intro">Planejando sua viagem para Ouro Preto? Preencha o formulário abaixo para receber dicas personalizadas ou nos envie 
+         uma mensagem!</p>
+    </header>
+    <main>
+        <section class="formulario">
+            <form action="/contato.html" method="get">
+                <div class="box-inputs">
+                    <label for="name">Nome:</label>
+                    <input type="text" id="name" name="name" placeholder="Digite seu nome completo" required>
+                </div>
+                <div class="box-inputs">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" placeholder="Digite seu email" required>
+                </div>
+                <div class="box-inputs">
+                    <label for="type-person">Qual seu estilo de passeio preferido?</label>
+                    <select name="type-person" id="type-person">
+                       <option value="historia">Histórico e Cultural (Igrejas e Museus)</option> 
+                       <option value="cultura">Gastronômico (Restaurantes e Doces)</option> 
+                       <option value="gastronomia">Carnaval e Festas Universitárias</option> 
+                    </select>
+                </div>
+                <div class="box-inputs">
+                    <label for="mensagem">Mensagem ou Dúvida:</label>
+                    <textarea name="mensagem" id="mensagem" rows="10" cols="50"></textarea>
+                </div>
+                <div class="box-inputs">
+                    <input type="submit" value="Enviar"> 
+                </div>
+            </form>
+        </section>
+    </main>
+     <footer>
+        <p>Guia Turístico de Ouro Preto - 2026</p>
+    </footer>
+</body>
+</html>    
